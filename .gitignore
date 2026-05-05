@@ -1,4 +1,5 @@
 .DS_Store
-.claude/
+.claude/projects/
+.claude/plans/
 node_modules/
 *_page_*.png

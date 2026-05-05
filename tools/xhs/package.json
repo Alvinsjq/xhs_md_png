@@ -1,0 +1,13 @@
+{
+  "name": "xhs-md-png",
+  "version": "1.0.0",
+  "description": "Convert Markdown to Xiaohongshu-ready PNG images",
+  "main": "xhs-export.js",
+  "scripts": {
+    "export": "node xhs-export.js"
+  },
+  "dependencies": {
+    "marked": "^15.0.12",
+    "puppeteer-core": "^24.42.0"
+  }
+}
